@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Espresso",
+    "category": "Coffee",
+    "price": 3.50,
+    "description": "Rich and bold espresso shot, perfect for a quick energy boost.",
+    "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "category": "Coffee",
+    "price": 4.50,
+    "description": "Creamy cappuccino with steamed milk and a sprinkle of cocoa.",
+    "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Latte",
+    "category": "Coffee",
+    "price": 4.75,
+    "description": "Smooth latte with espresso and steamed milk, customizable with flavors.",
+    "image": "https://images.unsplash.com/photo-1561047029-3000c68339ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Chocolate Cake",
+    "category": "Desserts",
+    "price": 6.00,
+    "description": "Decadent chocolate cake with rich frosting and fresh berries.",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Cheesecake",
+    "category": "Desserts",
+    "price": 5.50,
+    "description": "Creamy cheesecake with graham cracker crust and strawberry topping.",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Tiramisu",
+    "category": "Desserts",
+    "price": 6.50,
+    "description": "Classic Italian dessert with coffee-soaked ladyfingers and mascarpone.",
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Iced Tea",
+    "category": "Drinks",
+    "price": 3.00,
+    "description": "Refreshing iced tea, available in various flavors.",
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Smoothie",
+    "category": "Drinks",
+    "price": 5.00,
+    "description": "Fresh fruit smoothie, made with seasonal fruits and yogurt.",
+    "image": "https://images.unsplash.com/photo-1505252585461-9044ba741705?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Croissant",
+    "category": "Desserts",
+    "price": 3.50,
+    "description": "Buttery, flaky croissant, perfect with coffee.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Americano",
+    "category": "Coffee",
+    "price": 3.75,
+    "description": "Classic americano with hot water and espresso.",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  }
+]
